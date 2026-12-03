@@ -1,4 +1,4 @@
-# Hola, soy Ezequiel 👋
+# Hola, soy Ezequiel Bobadilla 👋
 
 Estudiante de **Ciencia de Datos en la UBA** (Exactas) de Buenos Aires, Argentina. Me gusta entender cómo funcionan las cosas, ya sea analizando datos, entrenando un modelo o armando una aplicación desde cero.
 Estoy buscando mi **primera experiencia profesional en IT** (datos, análisis o desarrollo junior), donde pueda aportar y seguir aprendiendo en equipo.
