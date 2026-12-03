@@ -44,7 +44,6 @@ Estoy buscando mi **primera experiencia profesional en IT** (datos, análisis o 
 
 - ✉️ ezequielbobadilla@gmail.com
 - 📍 Buenos Aires, Argentina.
-- 📱 Teléfono: +54 9 11 3637-6294.
 ---
 
 <sub>🇬🇧 **English:** Data Science student at the University of Buenos Aires (UBA), looking for my first junior role in IT (data, analytics or software development). Open to opportunities in Argentina and remote.</sub>
